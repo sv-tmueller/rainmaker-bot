@@ -1,0 +1,4 @@
+- [#537](https://github.com/sv-tmueller/rainmaker-bot/issues/537) Review net returns after fees under current policy using diagnostics and both replay runs
+- [#535](https://github.com/sv-tmueller/rainmaker-bot/issues/535) Correct delay replay comparisons across changing sets of priced bets
+- [#534](https://github.com/sv-tmueller/rainmaker-bot/issues/534) Correct stored and live ask documentation for both YES and NO prices
+- [#530](https://github.com/sv-tmueller/rainmaker-bot/issues/530) Test rendered dashboard age and stale warnings
