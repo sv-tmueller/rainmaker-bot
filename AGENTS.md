@@ -241,11 +241,8 @@ The golden end-to-end test (fixture markets and fixture forecasts in, expected
 ranked report out) is the safety net for the whole pipeline; keep it green
 before any change that touches forecasting, calibration, or ranking.
 
-Every skill and workflow built in this repo carries the `tm-` prefix
-(`/tm-advisor`, `/tm-kickoff`, `/tm-review-changes`, and so on). The prefix
-marks them as this project's own commands, so they are easy to tell apart from
-the out-of-the-box and plugin skills (superpowers and the like) in the same
-list. New project commands follow the same rule: name them `tm-<thing>`.
+Use the `tm-` prefix for skills and workflows built in this repo. Name new
+project commands `tm-<thing>`.
 
 ## How we work
 
@@ -298,9 +295,10 @@ Run the full check suite including the golden end-to-end test before review.
 Stop for Thomas on new costs, dependencies, irreversible actions or conflicts
 with architecture decisions. Leave `CLAUDE_CODE_SUBAGENT_MODEL` unset.
 
-Claude Code and Codex use the local flow below by default. Keep the project
-rules, safety gates and checks above. Use the legacy issue workflow only
-when Thomas explicitly requests it. Keep GitHub settings and CI unchanged.
+In Claude Code invoke `/orchestrai:tm-advisor`. In Codex select
+`orchestrai:tm-advisor`. Both hosts use the local flow below. Keep the
+project rules, safety gates and checks above. Keep GitHub settings and CI
+unchanged.
 
 ## Local flow
 
